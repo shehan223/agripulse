@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "744278789125",
+    "project_id": "agripulse-99e7a",
+    "firebase_url": "https://agripulse-99e7a-default-rtdb.firebaseio.com",
+    "storage_bucket": "agripulse-99e7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:744278789125:android:5ef915f52b0223f70ae06c",
+        "android_client_info": {
+          "package_name": "com.example.agripulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo-45ZfnNNZTjVqYL8Gd5cTQFTDvwbKNc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Agripulse" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary_forest_green</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="colorPrimary">@color/primary_forest_green</item>
+        <item name="colorOnPrimary">@color/accent_pure_white</item>
+        <item name="colorPrimaryContainer">@color/primary_container_vibrant_green</item>
+        <item name="colorOnPrimaryContainer">@color/accent_pure_white</item>
+
+        <item name="colorSecondary">@color/primary_container_vibrant_green</item>
+        <item name="colorOnSecondary">@color/accent_pure_white</item>
+        <item name="colorSecondaryContainer">@color/light_green_fill</item>
+        <item name="colorOnSecondaryContainer">@color/primary_forest_green</item>
+
+        <item name="colorError">@color/error_red</item>
+        <item name="colorOnError">@color/accent_pure_white</item>
+
+        <item name="android:windowBackground">@drawable/bg_gradient</item>
+        <item name="colorSurface">@color/accent_pure_white</item>
+        <item name="colorOnSurface">@color/primary_forest_green</item>
+        <item name="colorOutline">@color/gray_stroke</item>
+    </style>
+
+    <style name="Theme.Agripulse" parent="Base.Theme.Agripulse" />
+
+    <style name="ShapeAppearance.Agripulse.Input" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Agripulse.Circle" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearance.Agripulse.ProfileInput" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>

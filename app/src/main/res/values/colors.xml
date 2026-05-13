@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_forest_green">#1B5E20</color>
+    <color name="primary_container_vibrant_green">#4CAF50</color>
+    <color name="accent_pure_white">#FFFFFF</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="light_green_fill">#E8F5E9</color>
+    <color name="gray_stroke">#BDBDBD</color>
+    <color name="text_gray">#757575</color>
+
+    <!-- Standard colors if needed -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
